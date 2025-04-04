@@ -106,7 +106,7 @@ SUPPLY_CHAIN_RESILIENCE/
 
 ## Setup Instructions
 
-###Option 1: Docker Setup
+### Option 1: Docker Setup
 
 1. Clone this repository
 
