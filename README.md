@@ -103,6 +103,7 @@ SUPPLY_CHAIN_RESILIENCE/
 - `rag_evaluation_report.md`: A detailed comparison report of both RAG systems.
 
 
+---
 
 ## Setup Instructions
 
@@ -138,7 +139,7 @@ docker-compose up -d
 docker-compose down
 ```
 
-###Option 2: Manual Installation
+### Option 2: Manual Installation
 
 
 #### Prerequisites
