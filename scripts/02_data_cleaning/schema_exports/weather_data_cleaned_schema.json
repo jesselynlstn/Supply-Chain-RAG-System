@@ -1,0 +1,137 @@
+{
+  "collection_name": "weather_data_cleaned",
+  "total_documents": 50,
+  "sample_documents": 5,
+  "schema": [
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "timestamp": "datetime",
+      "weather": {
+        "temp": "float",
+        "wind_speed": "float",
+        "description": "str",
+        "humidity": "int",
+        "uvi": "float"
+      },
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "timestamp": "datetime",
+        "temp": "NoneType",
+        "wind_speed": "NoneType",
+        "description": "NoneType",
+        "humidity": "NoneType",
+        "uvi": "NoneType"
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "timestamp": "datetime",
+      "weather": {
+        "temp": "float",
+        "wind_speed": "float",
+        "description": "str",
+        "humidity": "int",
+        "uvi": "int"
+      },
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "timestamp": "datetime",
+        "temp": "NoneType",
+        "wind_speed": "NoneType",
+        "description": "NoneType",
+        "humidity": "NoneType",
+        "uvi": "NoneType"
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "timestamp": "datetime",
+      "weather": {
+        "temp": "float",
+        "wind_speed": "float",
+        "description": "str",
+        "humidity": "int",
+        "uvi": "float"
+      },
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "timestamp": "datetime",
+        "temp": "NoneType",
+        "wind_speed": "NoneType",
+        "description": "NoneType",
+        "humidity": "NoneType",
+        "uvi": "NoneType"
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "timestamp": "datetime",
+      "weather": {
+        "temp": "float",
+        "wind_speed": "float",
+        "description": "str",
+        "humidity": "int",
+        "uvi": "float"
+      },
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "timestamp": "datetime",
+        "temp": "NoneType",
+        "wind_speed": "NoneType",
+        "description": "NoneType",
+        "humidity": "NoneType",
+        "uvi": "NoneType"
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "timestamp": "datetime",
+      "weather": {
+        "temp": "float",
+        "wind_speed": "float",
+        "description": "str",
+        "humidity": "int",
+        "uvi": "float"
+      },
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "timestamp": "datetime",
+        "temp": "NoneType",
+        "wind_speed": "NoneType",
+        "description": "NoneType",
+        "humidity": "NoneType",
+        "uvi": "NoneType"
+      }
+    }
+  ]
+}

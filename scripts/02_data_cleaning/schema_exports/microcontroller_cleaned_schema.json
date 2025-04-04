@@ -1,0 +1,605 @@
+{
+  "collection_name": "microcontroller_cleaned",
+  "total_documents": 10,
+  "sample_documents": 5,
+  "schema": [
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "core_architecture": "str",
+        "memory_size": "str",
+        "memory_type": "str",
+        "max_frequency": "str",
+        "operating_voltage": "str",
+        "io_count": "str",
+        "package_type": "str",
+        "temperature_range": "str",
+        "interfaces": [
+          "str"
+        ],
+        "peripherals": [
+          "str"
+        ],
+        "lifecycle_status": "str",
+        "specs": {
+          "Projected EOL Date": "str",
+          "Case/Package": "str",
+          "Core Architecture": "str",
+          "Country of Origin": "str",
+          "Data Bus Width": "str",
+          "Density": "str",
+          "Frequency": "str",
+          "Height": "str",
+          "Interface": "str",
+          "Length": "str",
+          "Lifecycle Status": "str",
+          "Max Frequency": "str",
+          "Max Operating Temperature": "str",
+          "Max Supply Voltage": "str",
+          "Memory Size": "str",
+          "Memory Type": "str",
+          "Min Operating Temperature": "str",
+          "Min Supply Voltage": "str",
+          "Mount": "str",
+          "Number of ADC Channels": "str",
+          "Number of Bits": "str",
+          "Number of I2C Channels": "str",
+          "Number of I/Os": "str",
+          "Number of Pins": "str",
+          "Number of Programmable I/O": "str",
+          "Number of PWM Channels": "str",
+          "Number of SPI Channels": "str",
+          "Number of Timers/Counters": "str",
+          "Operating Supply Voltage": "str",
+          "Oscillator Type": "str",
+          "Peripherals": "str",
+          "Radiation Hardening": "str",
+          "RAM Size": "str",
+          "REACH SVHC": "str",
+          "RoHS": "str",
+          "Schedule B": "str",
+          "Termination": "str",
+          "Watchdog Timer": "str",
+          "Width": "str"
+        },
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "moq": "int",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ],
+            "minPrice": "float"
+          }
+        ],
+        "in_stock_count": "int",
+        "authorized_sellers": [
+          "str"
+        ],
+        "unauthorized_sellers": [
+          "str"
+        ],
+        "processing_timestamp": "str"
+      },
+      "part_data": {
+        "mpn": "str",
+        "shortDescription": "str",
+        "manufacturer": {
+          "name": "str"
+        },
+        "specs": [
+          {
+            "attribute": {
+              "name": "str"
+            },
+            "displayValue": "str"
+          }
+        ],
+        "sellers": [
+          {
+            "company": {
+              "name": "str"
+            },
+            "isAuthorized": "bool",
+            "offers": [
+              {
+                "inventoryLevel": "int",
+                "moq": "int",
+                "prices": [
+                  {
+                    "quantity": "int",
+                    "price": "float"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "core_architecture": "str",
+        "memory_size": "str",
+        "memory_type": "str",
+        "max_frequency": "str",
+        "operating_voltage": "str",
+        "io_count": "str",
+        "package_type": "str",
+        "temperature_range": "str",
+        "interfaces": "EmptyList",
+        "peripherals": [
+          "str"
+        ],
+        "lifecycle_status": "str",
+        "specs": {
+          "Projected EOL Date": "str",
+          "Access Time": "str",
+          "Address Bus Width": "str",
+          "Case/Package": "str",
+          "Core Architecture": "str",
+          "Country of Origin": "str",
+          "Data Bus Width": "str",
+          "Frequency": "str",
+          "Height": "str",
+          "Introduction Date": "str",
+          "Lead Free": "str",
+          "Length": "str",
+          "Lifecycle Status": "str",
+          "Max Frequency": "str",
+          "Max Operating Temperature": "str",
+          "Max Power Dissipation": "str",
+          "Max Supply Voltage": "str",
+          "Memory Type": "str",
+          "Min Operating Temperature": "str",
+          "Min Supply Voltage": "str",
+          "Nominal Supply Current": "str",
+          "Number of Bits": "str",
+          "Number of I/Os": "str",
+          "Number of Pins": "str",
+          "Number of Programmable I/O": "str",
+          "Number of Timers/Counters": "str",
+          "Number of USB Channels": "str",
+          "Oscillator Type": "str",
+          "Packaging": "str",
+          "Peripherals": "str",
+          "Radiation Hardening": "str",
+          "RAM Size": "str",
+          "REACH SVHC": "str",
+          "RoHS": "str",
+          "Schedule B": "str",
+          "Watchdog Timer": "str",
+          "Width": "str"
+        },
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "moq": "int",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ],
+            "minPrice": "float"
+          }
+        ],
+        "in_stock_count": "int",
+        "authorized_sellers": [
+          "str"
+        ],
+        "unauthorized_sellers": [
+          "str"
+        ],
+        "processing_timestamp": "str"
+      },
+      "part_data": {
+        "mpn": "str",
+        "shortDescription": "str",
+        "manufacturer": {
+          "name": "str"
+        },
+        "specs": [
+          {
+            "attribute": {
+              "name": "str"
+            },
+            "displayValue": "str"
+          }
+        ],
+        "sellers": [
+          {
+            "company": {
+              "name": "str"
+            },
+            "isAuthorized": "bool",
+            "offers": [
+              {
+                "inventoryLevel": "int",
+                "moq": "int",
+                "prices": [
+                  {
+                    "quantity": "int",
+                    "price": "float"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "core_architecture": "str",
+        "memory_size": "str",
+        "memory_type": "str",
+        "max_frequency": "str",
+        "operating_voltage": "str",
+        "io_count": "str",
+        "package_type": "str",
+        "temperature_range": "str",
+        "interfaces": [
+          "str"
+        ],
+        "peripherals": [
+          "str"
+        ],
+        "lifecycle_status": "str",
+        "specs": {
+          "Projected EOL Date": "str",
+          "Access Time": "str",
+          "Address Bus Width": "str",
+          "Case/Package": "str",
+          "Contact Plating": "str",
+          "Core Architecture": "str",
+          "Country of Origin": "str",
+          "Data Bus Width": "str",
+          "Density": "str",
+          "Frequency": "str",
+          "Height": "str",
+          "Interface": "str",
+          "Introduction Date": "str",
+          "Lead Free": "str",
+          "Length": "str",
+          "Lifecycle Status": "str",
+          "Max Frequency": "str",
+          "Max Operating Temperature": "str",
+          "Max Power Dissipation": "str",
+          "Max Supply Voltage": "str",
+          "Memory Size": "str",
+          "Memory Type": "str",
+          "Min Operating Temperature": "str",
+          "Min Supply Voltage": "str",
+          "Mount": "str",
+          "Nominal Supply Current": "str",
+          "Number of Bits": "str",
+          "Number of I/Os": "str",
+          "Number of Pins": "str",
+          "Number of Programmable I/O": "str",
+          "Number of Timers/Counters": "str",
+          "Oscillator Type": "str",
+          "Packaging": "str",
+          "Peripherals": "str",
+          "Radiation Hardening": "str",
+          "RAM Size": "str",
+          "REACH SVHC": "str",
+          "RoHS": "str",
+          "Schedule B": "str",
+          "Termination": "str",
+          "Watchdog Timer": "str",
+          "Width": "str"
+        },
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "moq": "int",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ],
+            "minPrice": "float"
+          }
+        ],
+        "in_stock_count": "int",
+        "authorized_sellers": [
+          "str"
+        ],
+        "unauthorized_sellers": [
+          "str"
+        ],
+        "processing_timestamp": "str"
+      },
+      "part_data": {
+        "mpn": "str",
+        "shortDescription": "str",
+        "manufacturer": {
+          "name": "str"
+        },
+        "specs": [
+          {
+            "attribute": {
+              "name": "str"
+            },
+            "displayValue": "str"
+          }
+        ],
+        "sellers": [
+          {
+            "company": {
+              "name": "str"
+            },
+            "isAuthorized": "bool",
+            "offers": [
+              {
+                "inventoryLevel": "int",
+                "moq": "int",
+                "prices": [
+                  {
+                    "quantity": "int",
+                    "price": "float"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "core_architecture": "str",
+        "memory_size": "str",
+        "memory_type": "str",
+        "max_frequency": "str",
+        "operating_voltage": "str",
+        "io_count": "str",
+        "package_type": "str",
+        "temperature_range": "str",
+        "interfaces": "EmptyList",
+        "peripherals": [
+          "str"
+        ],
+        "lifecycle_status": "str",
+        "specs": {
+          "Projected EOL Date": "str",
+          "Address Bus Width": "str",
+          "Case/Package": "str",
+          "Core Architecture": "str",
+          "Country of Origin": "str",
+          "Data Bus Width": "str",
+          "Frequency": "str",
+          "Height": "str",
+          "Introduction Date": "str",
+          "Lead Free": "str",
+          "Length": "str",
+          "Lifecycle Status": "str",
+          "Max Frequency": "str",
+          "Max Operating Temperature": "str",
+          "Max Power Dissipation": "str",
+          "Max Supply Voltage": "str",
+          "Memory Type": "str",
+          "Min Operating Temperature": "str",
+          "Min Supply Voltage": "str",
+          "Nominal Supply Current": "str",
+          "Number of ADC Channels": "str",
+          "Number of I/Os": "str",
+          "Number of Pins": "str",
+          "Number of Programmable I/O": "str",
+          "Number of PWM Channels": "str",
+          "Number of Timers/Counters": "str",
+          "Operating Supply Voltage": "str",
+          "Oscillator Type": "str",
+          "Peripherals": "str",
+          "Radiation Hardening": "str",
+          "RAM Size": "str",
+          "REACH SVHC": "str",
+          "RoHS": "str",
+          "Watchdog Timer": "str",
+          "Width": "str"
+        },
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "moq": "NoneType",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ],
+            "minPrice": "float"
+          }
+        ],
+        "in_stock_count": "int",
+        "authorized_sellers": [
+          "str"
+        ],
+        "unauthorized_sellers": [
+          "str"
+        ],
+        "processing_timestamp": "str"
+      },
+      "part_data": {
+        "mpn": "str",
+        "shortDescription": "str",
+        "manufacturer": {
+          "name": "str"
+        },
+        "specs": [
+          {
+            "attribute": {
+              "name": "str"
+            },
+            "displayValue": "str"
+          }
+        ],
+        "sellers": [
+          {
+            "company": {
+              "name": "str"
+            },
+            "isAuthorized": "bool",
+            "offers": [
+              {
+                "inventoryLevel": "int",
+                "moq": "NoneType",
+                "prices": [
+                  {
+                    "quantity": "int",
+                    "price": "float"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "core_architecture": "str",
+        "memory_size": "str",
+        "memory_type": "str",
+        "max_frequency": "str",
+        "operating_voltage": "str",
+        "io_count": "str",
+        "package_type": "str",
+        "temperature_range": "str",
+        "interfaces": [
+          "str"
+        ],
+        "peripherals": [
+          "str"
+        ],
+        "lifecycle_status": "str",
+        "specs": {
+          "Projected EOL Date": "str",
+          "Access Time": "str",
+          "Case/Package": "str",
+          "Core Architecture": "str",
+          "Country of Origin": "str",
+          "Data Bus Width": "str",
+          "Frequency": "str",
+          "Height": "str",
+          "Interface": "str",
+          "Introduction Date": "str",
+          "Lead Free": "str",
+          "Length": "str",
+          "Lifecycle Status": "str",
+          "Max Frequency": "str",
+          "Max Operating Temperature": "str",
+          "Max Power Dissipation": "str",
+          "Max Supply Voltage": "str",
+          "Memory Size": "str",
+          "Memory Type": "str",
+          "Min Operating Temperature": "str",
+          "Min Supply Voltage": "str",
+          "Number of I/Os": "str",
+          "Number of Pins": "str",
+          "Number of Programmable I/O": "str",
+          "Number of Timers/Counters": "str",
+          "Oscillator Type": "str",
+          "Packaging": "str",
+          "Peripherals": "str",
+          "Radiation Hardening": "str",
+          "RAM Size": "str",
+          "REACH SVHC": "str",
+          "RoHS": "str",
+          "Watchdog Timer": "str",
+          "Width": "str"
+        },
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "moq": "int",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ],
+            "minPrice": "float"
+          }
+        ],
+        "in_stock_count": "int",
+        "authorized_sellers": [
+          "str"
+        ],
+        "unauthorized_sellers": [
+          "str"
+        ],
+        "processing_timestamp": "str"
+      },
+      "part_data": {
+        "mpn": "str",
+        "shortDescription": "str",
+        "manufacturer": {
+          "name": "str"
+        },
+        "specs": [
+          {
+            "attribute": {
+              "name": "str"
+            },
+            "displayValue": "str"
+          }
+        ],
+        "sellers": [
+          {
+            "company": {
+              "name": "str"
+            },
+            "isAuthorized": "bool",
+            "offers": [
+              {
+                "inventoryLevel": "int",
+                "moq": "int",
+                "prices": [
+                  {
+                    "quantity": "int",
+                    "price": "float"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

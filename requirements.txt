@@ -1,0 +1,12 @@
+# Updated requirements.txt
+fastapi
+uvicorn
+pydantic
+pymongo
+openai
+python-dotenv
+requests
+# Use the new package name for Pinecone
+pinecone
+sentence_transformers
+neo4j

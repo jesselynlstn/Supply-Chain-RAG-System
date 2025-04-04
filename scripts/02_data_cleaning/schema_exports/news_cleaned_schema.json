@@ -1,0 +1,137 @@
+{
+  "collection_name": "news_cleaned",
+  "total_documents": 81,
+  "sample_documents": 5,
+  "schema": [
+    {
+      "text": "str",
+      "metadata": {
+        "article_id": "ObjectId",
+        "title": "str",
+        "topic": "str",
+        "publish_date": "str",
+        "url": "str",
+        "timestamp": "datetime",
+        "keywords": [
+          "str"
+        ],
+        "summary": "str",
+        "char_count": "int",
+        "processing_timestamp": "str"
+      },
+      "original_data": {
+        "_id": "ObjectId",
+        "topic": "str",
+        "title": "str",
+        "text": "str",
+        "publish_date": "str",
+        "url": "str",
+        "timestamp": "datetime"
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "article_id": "ObjectId",
+        "title": "str",
+        "topic": "str",
+        "publish_date": "str",
+        "url": "str",
+        "timestamp": "datetime",
+        "keywords": [
+          "str"
+        ],
+        "summary": "str",
+        "char_count": "int",
+        "processing_timestamp": "str"
+      },
+      "original_data": {
+        "_id": "ObjectId",
+        "topic": "str",
+        "title": "str",
+        "text": "str",
+        "publish_date": "str",
+        "url": "str",
+        "timestamp": "datetime"
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "article_id": "ObjectId",
+        "title": "str",
+        "topic": "str",
+        "publish_date": "NoneType",
+        "url": "str",
+        "timestamp": "datetime",
+        "keywords": [
+          "str"
+        ],
+        "summary": "str",
+        "char_count": "int",
+        "processing_timestamp": "str"
+      },
+      "original_data": {
+        "_id": "ObjectId",
+        "topic": "str",
+        "title": "str",
+        "text": "str",
+        "publish_date": "NoneType",
+        "url": "str",
+        "timestamp": "datetime"
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "article_id": "ObjectId",
+        "title": "str",
+        "topic": "str",
+        "publish_date": "NoneType",
+        "url": "str",
+        "timestamp": "datetime",
+        "keywords": [
+          "str"
+        ],
+        "summary": "str",
+        "char_count": "int",
+        "processing_timestamp": "str"
+      },
+      "original_data": {
+        "_id": "ObjectId",
+        "topic": "str",
+        "title": "str",
+        "text": "str",
+        "publish_date": "NoneType",
+        "url": "str",
+        "timestamp": "datetime"
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "article_id": "ObjectId",
+        "title": "str",
+        "topic": "str",
+        "publish_date": "NoneType",
+        "url": "str",
+        "timestamp": "datetime",
+        "keywords": [
+          "str"
+        ],
+        "summary": "str",
+        "char_count": "int",
+        "processing_timestamp": "str"
+      },
+      "original_data": {
+        "_id": "ObjectId",
+        "topic": "str",
+        "title": "str",
+        "text": "str",
+        "publish_date": "NoneType",
+        "url": "str",
+        "timestamp": "datetime"
+      }
+    }
+  ]
+}

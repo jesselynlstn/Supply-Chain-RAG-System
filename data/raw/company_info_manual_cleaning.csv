@@ -1,0 +1,90 @@
+company_info_manual_cleaning
+company_name;is_manufacturer;is_seller;wikipedia_url;description;headquarters;founded;website;industry
+Cornell Dubilier;TRUE;FALSE;https://en.wikipedia.org/wiki/List_of_electronic_component_packaging_types;Integrated circuits and certain other electronic components are put into protective packages to allow easy handling and assembly onto printed circuit boards and to protect the devices from damage. A very large number of package types exist.  Some package types have standardized dimensions and tolerances, and are registered with trade industry associations such as JEDEC and Pro Electron. Other types are proprietary designations that may be made by only one or two manufacturers. Integrated circuit packaging is the last assembly process before testing and shipping devices to customers.;Liberty, South Carolina, U.S.;;;
+Infineon;TRUE;FALSE;https://en.wikipedia.org/wiki/Infineon_Technologies;Infineon Technologies AG is Germany's largest semiconductor manufacturer. The company was spun-off from Siemens AG in 1999.[4] Infineon has about 58,000 employees in 2024 and is one of the ten largest semiconductor manufacturers worldwide.[3][5] In 2024 the company achieved sales of approximately €15 billion.[3];Neubiberg, Germany;"1 April 1999; 25 years ago (1999-04-01)";https://www.infineon.com/;Semiconductor
+Kingston;TRUE;FALSE;https://en.wikipedia.org/wiki/Kingston_Technology;Kingston Technology Corporation is an American multinational computer technology corporation that develops, manufactures, sells and supports flash memory products, other computer-related memory products, as well as the HyperX gaming division (now owned by HP).[2] Headquartered in Fountain Valley, California, United States, Kingston Technology employs more than 3,000 employees worldwide as of Q1 2016. The company has manufacturing and logistics facilities in the United States, United Kingdom, Ireland, Taiwan, and China.;Fountain Valley, California, U.S.;"1987; 38 years ago (1987)";https://www.kingston.com/en;Computer data storage
+Microchip;TRUE;TRUE;https://en.wikipedia.org/wiki/Microchip_Technology;Microchip Technology Incorporated is a publicly listed American semiconductor corporation that manufactures microcontroller, mixed-signal, analog, and Flash-IP integrated circuits.;Chandler, Arizona, U.S.;"1989; 36 years ago (1989)";https://www.microchip.com/;Semiconductors
+Vishay BCcomponents;TRUE;FALSE;https://en.wikipedia.org/wiki/Vishay_Intertechnology;Vishay Intertechnology, Inc. is an American manufacturer of discrete semiconductors and passive electronic components founded by Polish-born businessman Felix Zandman. Vishay has manufacturing plants in Israel, Asia, Europe, and the Americas where it produces rectifiers, diodes, MOSFETs, optoelectronics, selected integrated circuits, resistors, capacitors, and inductors. Vishay Intertechnology revenues for 2024 were $2.9 billion.[1] At the end of 2024, Vishay had approximately 22,700 full-time employees.[1];Malvern, Pennsylvania, U.S.;"1962; 63 years ago (1962)";http://vishay.com;electronics
+onsemi;TRUE;FALSE;https://en.wikipedia.org/wiki/Onsemi;ON Semiconductor Corporation (stylized and doing business as onsemi) is an American semiconductor supplier company, based in Scottsdale, Arizona. Products include power and signal management, logic, discrete, and custom devices for automotive, communications, computing, consumer, industrial, LED lighting, medical, military/aerospace and power applications. onsemi runs a network of manufacturing facilities, sales offices and design centers in North America, Europe, and the Asia Pacific regions. Based on its 2016 revenues of $3.907 billion,[2] onsemi ranked among the worldwide top 20 semiconductor sales leaders,[3] and was ranked No. 483 on the 2022 Fortune 500 based on its 2021 sales.[4][5];Scottsdale, Arizona, U.S.;"1999; 26 years ago (1999)";https://www.onsemi.com/;Semiconductors
+AAA CHIPS;FALSE;TRUE;;;Sai Wan, Hong Kong;;;
+ACDS;FALSE;TRUE;;;Beynost, France;;;
+ALLICDATA ELECTRONICS;FALSE;TRUE;;;Mong Kok, Kownloon, Hong Kong;;;
+Abacus Technologies;FALSE;TRUE;;;Birmingham, U.K.;;;
+Ampacity Systems;FALSE;TRUE;;;Kuala Lumpur, Malaysia;;;
+Anglia;FALSE;TRUE;https://en.wikipedia.org/wiki/Anglia_Components;;Cambridgeshire, U.K.;;;
+Antdic Electronics;FALSE;TRUE;;;Eastern District, Hong Kong;;;
+Armbar Industries;FALSE;TRUE;;;New Jersey, U.S.;;;
+Arrow Electronics;FALSE;TRUE;https://en.wikipedia.org/wiki/Arrow_Electronics;;Stretford, U.K.;;;
+Avnet;FALSE;TRUE;https://en.wikipedia.org/wiki/Avnet;Avnet, Inc. is a distributor of electronic components headquartered in Phoenix, Arizona, named after Charles Avnet, who founded the company in 1921. After its start on Manhattan's Radio Row, the company became incorporated in 1955 and began trading on the New York Stock Exchange in 1961. On May 8, 2018, Avnet changed stock markets to Nasdaq,[3] trading under the same ticker AVT.;Phoenix, Arizona, U.S.;"1921; 104 years ago (1921)New York City, New York, U.S.";https://www.avnet.com/;Electronics
+Aztech;FALSE;TRUE;;;Singapore;;;
+Bettlink;FALSE;TRUE;;;Mong Kok, Kownloon, Hong Kong;;;
+CXDA Electronics;FALSE;TRUE;;;Shenzhen, Guangdong, China;;;
+Chip One Stop;FALSE;TRUE;https://en.wikipedia.org/wiki/CHIPS_and_Science_Act;"The CHIPS and Science Act is a U.S. federal statute enacted by the 117th United States Congress and signed into law by President Joe Biden on August 9, 2022. The act authorizes roughly $280 billion in new funding to boost domestic research and manufacturing of semiconductors in the United States, for which it appropriates $52.7 billion.[1][2][3] 
+The act includes $39 billion in subsidies for chip manufacturing on U.S. soil along with 25% investment tax credits for costs of manufacturing equipment, and $13 billion for semiconductor research and workforce training, with the dual aim of strengthening American supply chain resilience and countering China.[4][5]: 1  It also invests $174 billion in the overall ecosystem of public sector research in science and technology, advancing human spaceflight, quantum computing, materials science, biotechnology, experimental physics, research security, social and ethical considerations, workforce development and diversity, equity, and inclusion efforts at NASA, NSF, DOE, EDA, and NIST.[6][7][8][9][10][11]";Kanagawa, Japan;;;
+Chip One Stop Global;FALSE;TRUE;https://en.wikipedia.org/wiki/CHIPS_and_Science_Act;"The CHIPS and Science Act is a U.S. federal statute enacted by the 117th United States Congress and signed into law by President Joe Biden on August 9, 2022. The act authorizes roughly $280 billion in new funding to boost domestic research and manufacturing of semiconductors in the United States, for which it appropriates $52.7 billion.[1][2][3] 
+The act includes $39 billion in subsidies for chip manufacturing on U.S. soil along with 25% investment tax credits for costs of manufacturing equipment, and $13 billion for semiconductor research and workforce training, with the dual aim of strengthening American supply chain resilience and countering China.[4][5]: 1  It also invests $174 billion in the overall ecosystem of public sector research in science and technology, advancing human spaceflight, quantum computing, materials science, biotechnology, experimental physics, research security, social and ethical considerations, workforce development and diversity, equity, and inclusion efforts at NASA, NSF, DOE, EDA, and NIST.[6][7][8][9][10][11]";Kanagawa, Japan;;;
+Chipdigger;FALSE;TRUE;;;Shenzhen, Guangdong, China;;;
+Chipsmall Limited;FALSE;TRUE;;;Shenzhen, Guangdong, China;;;
+Classic Components;FALSE;TRUE;;;Mong Kok, Kownloon, Hong Kong;;;
+ComSIT Distribution GmbH;FALSE;TRUE;;;Zolling, Germany;;;
+Component Stockers USA;FALSE;TRUE;;;U.S.;;;
+Conrad;FALSE;TRUE;;;Bavaria, Germany;;;
+CoreStaff;FALSE;TRUE;;;Toshima-ku, Japan;;;
+Corohmni;FALSE;TRUE;;;Johannesburg, South Africa;;;
+Decca Corp;FALSE;TRUE;;;Oberbayern, Germany;;;
+DigiKey;FALSE;TRUE;https://en.wikipedia.org/wiki/DigiKey;DigiKey Corporation (formerly written as Digi-Key) is an American company based in Thief River Falls, Minnesota, that distributes electronic components. The company was founded in 1972 by Ronald Stordahl. DigiKey is the fourth largest electronic component distributor in North America and the fifth largest electronic component distributor overall.[3] Stordahl privately owns the company.[4];Thief River Falls, Minnesota, United States;1972 (1972);https://digikey.com/;Electronics distribution
+DigiKey Marketplace;FALSE;TRUE;https://en.wikipedia.org/wiki/DigiKey;DigiKey Corporation (formerly written as Digi-Key) is an American company based in Thief River Falls, Minnesota, that distributes electronic components. The company was founded in 1972 by Ronald Stordahl. DigiKey is the fourth largest electronic component distributor in North America and the fifth largest electronic component distributor overall.[3] Stordahl privately owns the company.[4];Thief River Falls, Minnesota, United States;1972 (1972);https://digikey.com/;Electronics distribution
+Easev;FALSE;TRUE;;;Mong Kok, Kownloon, Hong Kong;;;
+Eastek;FALSE;TRUE;;;Illinois, U.S. ;;;
+Epart123;FALSE;TRUE;;;Mong Kok, Kownloon, Hong Kong;;;
+Esaler Electronic;FALSE;TRUE;;;Mong Kok, Kownloon, Hong Kong;;;
+Farnell;FALSE;TRUE;;;Leeds, U.K.;;;
+Flip Electronics;FALSE;TRUE;;;Georgia, U.S.;;;
+Fly-Wing Technology;FALSE;TRUE;;;Shenzhen, Guangdong, China;;;
+Fmall Co., Limited;FALSE;TRUE;;;Mong Kok, Kowloon, Hong Kong;;;
+Future Electronics;FALSE;TRUE;;;Bolton, U.K.;;;
+GreenChips;FALSE;TRUE;;;Lustenau, Austria;;;
+Heisener Electronics;FALSE;TRUE;;;Mong Kok, Hong Kong;;;
+IBS Electronics;FALSE;TRUE;;;California, U.S.;;;
+ICPartonline;FALSE;TRUE;;;Mong Kok, Kowloon, Hong Kong;;;
+J3;FALSE;TRUE;;;Auckland, New Zealand;;;
+LCSC;FALSE;TRUE;;;Shenzhen, Guangdong, China;;;
+LZChips;FALSE;TRUE;;;Shenzhen, Guangdong, China;;;
+Lingto Electronic Ltd.;FALSE;TRUE;;;Shenzhen, Guangdong, China;;;
+Lixinc;FALSE;TRUE;;;Shenzhen, Guangdong, China;;;
+Lucentia Tech;FALSE;TRUE;;;Greenville, U.S.;;;
+Maritex;FALSE;TRUE;;;Gdynia, Poland;;;
+Master Electronics;FALSE;TRUE;;;U.S.;;;
+Microchip USA;FALSE;TRUE;;;Florida, U.S.;;;
+Mouser;FALSE;TRUE;;;Mansfield, Texas, U.S.;;;
+NAC Semi;FALSE;TRUE;;;Florida, U.S.;;;
+New Yorker Electronics;FALSE;TRUE;;;New Jersey, U.S.;;;
+Newark;FALSE;TRUE;https://en.wikipedia.org/wiki/Newark_(company);Newark, also called Newark Electronics, Newark element14, or Newark (an Avnet Company), is a high-service electronic components distributor serving North America and parts of Central and South America.  Founded in 1934 as Newark Electric, a small Chicago shop selling radio parts, the company is the Americas division of Farnell Global (part of Avnet) and is one of the largest electronics distributor worldwide.;Chicago, Illinois, U.S.;1934;http://newark.com;Electronic components
+Onlinecomponents.com;FALSE;TRUE;;;Phoenix, Arizona, U.S.;;;
+Origin Data Global Limited;FALSE;TRUE;;;Shenzhen, Guangdong, China;;;
+PUI;FALSE;TRUE;;;California, U.S.;;;
+Quest;FALSE;TRUE;;;California, U.S.;;;
+RS (Formerly Allied Electronics);FALSE;TRUE;;;Texas, U.S.;;;
+Richardson RFPD;FALSE;TRUE;;;Canada;;;
+Robosynatics;FALSE;TRUE;;;Sau Paulo, Brazil;;;
+Rochester Electronics;FALSE;TRUE;https://en.wikipedia.org/wiki/Rochester_Electronics;Rochester Electronics, LLC is a privately owned American technology company headquartered in Newburyport, MA, United States that manufactures and globally distributes semiconductors that are either obsolete or nearing the end of their product lifecycle. The company is authorized by over 70 semiconductor manufacturers and is licensed to manufacture and distribute semiconductors that are no longer produced by the original manufacturer.;Newburyport, Massachusetts, U.S.;1981 Rochester, New Hampshire, United States;https://www.rocelec.com/;Electronics
+SHENGYU ELECTRONICS;FALSE;TRUE;;;Shenzhen, Guangdong, China;;;
+Schukat;FALSE;TRUE;;;Monheim am Rhein, Germany;;;
+Semicontronic;FALSE;TRUE;;;Mexico City, Mexico;;;
+Sourceability;FALSE;TRUE;;;Texas, U.S.;;;
+Sourcengine;FALSE;TRUE;;;Texas, U.S.;;;
+Suntronic;FALSE;TRUE;;;Shenzhen, Guangdong, China;;;
+TME;FALSE;TRUE;;;Birmingham, U.K.;;;
+TTI;FALSE;TRUE;;;Texas, U.S.;;;
+Tactical IC USA;FALSE;TRUE;;;Connecticut, U.S.;;;
+TodayComponents;FALSE;TRUE;;;Texas, U.S.;;;
+VNN Services;FALSE;TRUE;;;Lyon, France;;;
+Verical;FALSE;TRUE;;;Colorado, U.S.;;;
+Vigor Components;FALSE;TRUE;;;Singapore;;;
+Weyland Electronics Group Pte. Ltd.;FALSE;TRUE;;;Singapore;;;
+Win Source;FALSE;TRUE;;;Fanling, Hong Kong;"21 February 1987; 38 years ago (1987-02-21), in Industrial Technology Research Institute, Hsinchu, Taiwan";https://www.tsmc.com/;Semiconductors
+Worldway Electronics;FALSE;TRUE;;;Shenzhen, Guangdong, China;;;
+YIC International;FALSE;TRUE;;;Kwun Tong, Kowloon, Hong Kong;;;
+ZTZ Technology Limited;FALSE;TRUE;;;Shenzhen, Guangdong, China;;;
+Zoro;FALSE;TRUE;;;Leicester, U.K.;;;
+element14 APAC;FALSE;TRUE;;;Singapore;;;

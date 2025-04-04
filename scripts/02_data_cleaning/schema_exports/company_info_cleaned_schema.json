@@ -1,0 +1,122 @@
+{
+  "collection_name": "company_info_cleaned",
+  "total_documents": 86,
+  "sample_documents": 5,
+  "schema": [
+    {
+      "mongo_id": "ObjectId",
+      "company_name": "str",
+      "is_manufacturer": "bool",
+      "is_seller": "bool",
+      "wikipedia_url": "str",
+      "description": "str",
+      "headquarters": "str",
+      "founded": "float",
+      "website": "float",
+      "industry": "float",
+      "text": "str",
+      "metadata": {
+        "company_name": "str",
+        "headquarters": "str",
+        "is_manufacturer": "bool",
+        "is_seller": "bool",
+        "product_categories": "NoneType",
+        "founded": "float",
+        "revenue": "NoneType",
+        "employees": "NoneType"
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "company_name": "str",
+      "is_manufacturer": "bool",
+      "is_seller": "bool",
+      "wikipedia_url": "str",
+      "description": "str",
+      "headquarters": "str",
+      "founded": "str",
+      "website": "str",
+      "industry": "str",
+      "text": "str",
+      "metadata": {
+        "company_name": "str",
+        "headquarters": "str",
+        "is_manufacturer": "bool",
+        "is_seller": "bool",
+        "product_categories": "NoneType",
+        "founded": "str",
+        "revenue": "NoneType",
+        "employees": "NoneType"
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "company_name": "str",
+      "is_manufacturer": "bool",
+      "is_seller": "bool",
+      "wikipedia_url": "str",
+      "description": "str",
+      "headquarters": "str",
+      "founded": "str",
+      "website": "str",
+      "industry": "str",
+      "text": "str",
+      "metadata": {
+        "company_name": "str",
+        "headquarters": "str",
+        "is_manufacturer": "bool",
+        "is_seller": "bool",
+        "product_categories": "NoneType",
+        "founded": "str",
+        "revenue": "NoneType",
+        "employees": "NoneType"
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "company_name": "str",
+      "is_manufacturer": "bool",
+      "is_seller": "bool",
+      "wikipedia_url": "str",
+      "description": "str",
+      "headquarters": "str",
+      "founded": "str",
+      "website": "str",
+      "industry": "str",
+      "text": "str",
+      "metadata": {
+        "company_name": "str",
+        "headquarters": "str",
+        "is_manufacturer": "bool",
+        "is_seller": "bool",
+        "product_categories": "NoneType",
+        "founded": "str",
+        "revenue": "NoneType",
+        "employees": "NoneType"
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "company_name": "str",
+      "is_manufacturer": "bool",
+      "is_seller": "bool",
+      "wikipedia_url": "str",
+      "description": "str",
+      "headquarters": "str",
+      "founded": "str",
+      "website": "str",
+      "industry": "str",
+      "text": "str",
+      "metadata": {
+        "company_name": "str",
+        "headquarters": "str",
+        "is_manufacturer": "bool",
+        "is_seller": "bool",
+        "product_categories": "NoneType",
+        "founded": "str",
+        "revenue": "NoneType",
+        "employees": "NoneType"
+      }
+    }
+  ]
+}

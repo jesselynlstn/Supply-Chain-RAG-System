@@ -1,0 +1,10 @@
+#this is the file for the dependencies
+
+fastapi
+uvicorn
+pydantic
+pymongo
+openai
+python-dotenv
+requests
+matplotlib

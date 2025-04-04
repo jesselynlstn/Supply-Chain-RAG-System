@@ -1,0 +1,177 @@
+{
+  "collection_name": "weather_forecasts_cleaned",
+  "total_documents": 350,
+  "sample_documents": 5,
+  "schema": [
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "date": "str",
+      "forecast": {
+        "temp_day": "float",
+        "temp_night": "float",
+        "wind_speed": "float",
+        "rain": "float",
+        "snow": "int",
+        "description": "str"
+      },
+      "timestamp": "datetime",
+      "source": "str",
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "source": "str",
+        "date": "str",
+        "timestamp": "datetime",
+        "forecast": {
+          "temp_day": "float",
+          "temp_night": "float",
+          "wind_speed": "float",
+          "rain": "float",
+          "snow": "int",
+          "description": "str"
+        }
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "date": "str",
+      "forecast": {
+        "temp_day": "float",
+        "temp_night": "float",
+        "wind_speed": "float",
+        "rain": "float",
+        "snow": "int",
+        "description": "str"
+      },
+      "timestamp": "datetime",
+      "source": "str",
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "source": "str",
+        "date": "str",
+        "timestamp": "datetime",
+        "forecast": {
+          "temp_day": "float",
+          "temp_night": "float",
+          "wind_speed": "float",
+          "rain": "float",
+          "snow": "int",
+          "description": "str"
+        }
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "date": "str",
+      "forecast": {
+        "temp_day": "float",
+        "temp_night": "float",
+        "wind_speed": "float",
+        "rain": "float",
+        "snow": "int",
+        "description": "str"
+      },
+      "timestamp": "datetime",
+      "source": "str",
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "source": "str",
+        "date": "str",
+        "timestamp": "datetime",
+        "forecast": {
+          "temp_day": "float",
+          "temp_night": "float",
+          "wind_speed": "float",
+          "rain": "float",
+          "snow": "int",
+          "description": "str"
+        }
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "date": "str",
+      "forecast": {
+        "temp_day": "float",
+        "temp_night": "float",
+        "wind_speed": "float",
+        "rain": "int",
+        "snow": "int",
+        "description": "str"
+      },
+      "timestamp": "datetime",
+      "source": "str",
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "source": "str",
+        "date": "str",
+        "timestamp": "datetime",
+        "forecast": {
+          "temp_day": "float",
+          "temp_night": "float",
+          "wind_speed": "float",
+          "rain": "int",
+          "snow": "int",
+          "description": "str"
+        }
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "date": "str",
+      "forecast": {
+        "temp_day": "float",
+        "temp_night": "float",
+        "wind_speed": "float",
+        "rain": "float",
+        "snow": "int",
+        "description": "str"
+      },
+      "timestamp": "datetime",
+      "source": "str",
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "source": "str",
+        "date": "str",
+        "timestamp": "datetime",
+        "forecast": {
+          "temp_day": "float",
+          "temp_night": "float",
+          "wind_speed": "float",
+          "rain": "float",
+          "snow": "int",
+          "description": "str"
+        }
+      }
+    }
+  ]
+}

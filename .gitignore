@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+ENV/
+.venv/
+
+# Environment variables
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.class
+
+# Large libraries and binaries
+*.dylib
+*.so
+*.dll
+*.jar
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.swp

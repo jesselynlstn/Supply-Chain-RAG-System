@@ -1,0 +1,147 @@
+{
+  "collection_name": "weather_alerts_cleaned",
+  "total_documents": 13,
+  "sample_documents": 5,
+  "schema": [
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "alert": {
+        "event": "str",
+        "description": "str",
+        "sender": "str",
+        "start": "str",
+        "end": "str"
+      },
+      "timestamp": "datetime",
+      "source": "str",
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "source": "str",
+        "timestamp": "datetime",
+        "alert_event": "str",
+        "alert_description": "str",
+        "alert_sender": "str",
+        "alert_start": "str",
+        "alert_end": "str"
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "alert": {
+        "event": "str",
+        "description": "str",
+        "sender": "str",
+        "start": "str",
+        "end": "str"
+      },
+      "timestamp": "datetime",
+      "source": "str",
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "source": "str",
+        "timestamp": "datetime",
+        "alert_event": "str",
+        "alert_description": "str",
+        "alert_sender": "str",
+        "alert_start": "str",
+        "alert_end": "str"
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "alert": {
+        "event": "str",
+        "description": "str",
+        "sender": "str",
+        "start": "str",
+        "end": "str"
+      },
+      "timestamp": "datetime",
+      "source": "str",
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "source": "str",
+        "timestamp": "datetime",
+        "alert_event": "str",
+        "alert_description": "str",
+        "alert_sender": "str",
+        "alert_start": "str",
+        "alert_end": "str"
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "alert": {
+        "event": "str",
+        "description": "str",
+        "sender": "str",
+        "start": "str",
+        "end": "str"
+      },
+      "timestamp": "datetime",
+      "source": "str",
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "source": "str",
+        "timestamp": "datetime",
+        "alert_event": "str",
+        "alert_description": "str",
+        "alert_sender": "str",
+        "alert_start": "str",
+        "alert_end": "str"
+      }
+    },
+    {
+      "mongo_id": "ObjectId",
+      "headquarters": "str",
+      "lat": "float",
+      "lon": "float",
+      "alert": {
+        "event": "str",
+        "description": "str",
+        "sender": "str",
+        "start": "str",
+        "end": "str"
+      },
+      "timestamp": "datetime",
+      "source": "str",
+      "text": "str",
+      "metadata": {
+        "location": "str",
+        "lat": "float",
+        "lon": "float",
+        "source": "str",
+        "timestamp": "datetime",
+        "alert_event": "str",
+        "alert_description": "str",
+        "alert_sender": "str",
+        "alert_start": "str",
+        "alert_end": "str"
+      }
+    }
+  ]
+}

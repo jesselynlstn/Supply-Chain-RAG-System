@@ -1,0 +1,493 @@
+{
+  "collection_name": "memory_chip_cleaned",
+  "total_documents": 10,
+  "sample_documents": 5,
+  "schema": [
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "memory_type": "str",
+        "memory_size": "str",
+        "speed": "str",
+        "voltage": "str",
+        "package_type": "str",
+        "temperature_range": "str",
+        "interface": "str",
+        "lifecycle_status": "str",
+        "specs": {
+          "Lifecycle Status": "str"
+        },
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "moq": "int",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ],
+            "minPrice": "float"
+          }
+        ],
+        "in_stock_count": "int",
+        "authorized_sellers": [
+          "str"
+        ],
+        "unauthorized_sellers": [
+          "str"
+        ],
+        "description": "str"
+      },
+      "part_data": {
+        "mpn": "str",
+        "shortDescription": "str",
+        "manufacturer": {
+          "name": "str"
+        },
+        "specs": [
+          {
+            "attribute": {
+              "name": "str"
+            },
+            "displayValue": "str"
+          }
+        ],
+        "sellers": [
+          {
+            "company": {
+              "name": "str"
+            },
+            "isAuthorized": "bool",
+            "offers": [
+              {
+                "inventoryLevel": "int",
+                "moq": "int",
+                "prices": [
+                  {
+                    "quantity": "int",
+                    "price": "float"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "memory_type": "str",
+        "memory_size": "str",
+        "speed": "str",
+        "voltage": "str",
+        "package_type": "str",
+        "temperature_range": "str",
+        "interface": "str",
+        "lifecycle_status": "str",
+        "specs": {
+          "Access Time": "str",
+          "Address Bus Width": "str",
+          "Case/Package": "str",
+          "Density": "str",
+          "Halogen Free": "str",
+          "Height": "str",
+          "Interface": "str",
+          "Lead Free": "str",
+          "Length": "str",
+          "Lifecycle Status": "str",
+          "Manufacturer Lifecycle Status": "str",
+          "Max Frequency": "str",
+          "Max Operating Temperature": "str",
+          "Max Supply Voltage": "str",
+          "Memory Size": "str",
+          "Memory Type": "str",
+          "Min Operating Temperature": "str",
+          "Min Supply Voltage": "str",
+          "Mount": "str",
+          "Nominal Supply Current": "str",
+          "Number of Pins": "str",
+          "Number of Ports": "str",
+          "Number of Words": "str",
+          "Operating Supply Voltage": "str",
+          "Packaging": "str",
+          "Radiation Hardening": "str",
+          "REACH SVHC": "str",
+          "RoHS": "str",
+          "Schedule B": "str",
+          "Sync/Async": "str",
+          "Width": "str",
+          "Word Size": "str"
+        },
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "moq": "int",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ],
+            "minPrice": "float"
+          }
+        ],
+        "in_stock_count": "int",
+        "authorized_sellers": [
+          "str"
+        ],
+        "unauthorized_sellers": [
+          "str"
+        ],
+        "description": "str"
+      },
+      "part_data": {
+        "mpn": "str",
+        "shortDescription": "str",
+        "manufacturer": {
+          "name": "str"
+        },
+        "specs": [
+          {
+            "attribute": {
+              "name": "str"
+            },
+            "displayValue": "str"
+          }
+        ],
+        "sellers": [
+          {
+            "company": {
+              "name": "str"
+            },
+            "isAuthorized": "bool",
+            "offers": [
+              {
+                "inventoryLevel": "int",
+                "moq": "int",
+                "prices": [
+                  {
+                    "quantity": "int",
+                    "price": "float"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "memory_type": "str",
+        "memory_size": "str",
+        "speed": "str",
+        "voltage": "str",
+        "package_type": "str",
+        "temperature_range": "str",
+        "interface": "str",
+        "lifecycle_status": "str",
+        "specs": {
+          "Projected EOL Date": "str",
+          "Access Time": "str",
+          "Case/Package": "str",
+          "Contact Plating": "str",
+          "Country of Origin": "str",
+          "Density": "str",
+          "Frequency": "str",
+          "Height": "str",
+          "Interface": "str",
+          "Lead Free": "str",
+          "Length": "str",
+          "Lifecycle Status": "str",
+          "Max Operating Temperature": "str",
+          "Max Supply Voltage": "str",
+          "Memory Size": "str",
+          "Memory Type": "str",
+          "Min Operating Temperature": "str",
+          "Min Supply Voltage": "str",
+          "Mount": "str",
+          "Nominal Supply Current": "str",
+          "Number of Pins": "str",
+          "Number of Words": "str",
+          "Operating Supply Current": "str",
+          "Operating Supply Voltage": "str",
+          "Radiation Hardening": "str",
+          "RoHS": "str",
+          "Schedule B": "str",
+          "Weight": "str",
+          "Width": "str"
+        },
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "moq": "int",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ],
+            "minPrice": "float"
+          }
+        ],
+        "in_stock_count": "int",
+        "authorized_sellers": [
+          "str"
+        ],
+        "unauthorized_sellers": [
+          "str"
+        ],
+        "description": "str"
+      },
+      "part_data": {
+        "mpn": "str",
+        "shortDescription": "str",
+        "manufacturer": {
+          "name": "str"
+        },
+        "specs": [
+          {
+            "attribute": {
+              "name": "str"
+            },
+            "displayValue": "str"
+          }
+        ],
+        "sellers": [
+          {
+            "company": {
+              "name": "str"
+            },
+            "isAuthorized": "bool",
+            "offers": [
+              {
+                "inventoryLevel": "int",
+                "moq": "int",
+                "prices": [
+                  {
+                    "quantity": "int",
+                    "price": "float"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "memory_type": "str",
+        "memory_size": "str",
+        "speed": "str",
+        "voltage": "str",
+        "package_type": "str",
+        "temperature_range": "str",
+        "interface": "str",
+        "lifecycle_status": "str",
+        "specs": {
+          "Projected EOL Date": "str",
+          "Access Time": "str",
+          "Ambient Temperature Range High": "str",
+          "Contact Plating": "str",
+          "Country of Origin": "str",
+          "Density": "str",
+          "Frequency": "str",
+          "Height": "str",
+          "Interface": "str",
+          "Introduction Date": "str",
+          "Lead Free": "str",
+          "Lifecycle Status": "str",
+          "Max Operating Temperature": "str",
+          "Max Supply Voltage": "str",
+          "Memory Size": "str",
+          "Memory Type": "str",
+          "Min Operating Temperature": "str",
+          "Min Supply Voltage": "str",
+          "Mount": "str",
+          "Nominal Supply Current": "str",
+          "Operating Supply Voltage": "str",
+          "Page Size": "str",
+          "RoHS": "str",
+          "Schedule B": "str"
+        },
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "moq": "int",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ],
+            "minPrice": "float"
+          }
+        ],
+        "in_stock_count": "int",
+        "authorized_sellers": [
+          "str"
+        ],
+        "unauthorized_sellers": [
+          "str"
+        ],
+        "description": "str"
+      },
+      "part_data": {
+        "mpn": "str",
+        "shortDescription": "str",
+        "manufacturer": {
+          "name": "str"
+        },
+        "specs": [
+          {
+            "attribute": {
+              "name": "str"
+            },
+            "displayValue": "str"
+          }
+        ],
+        "sellers": [
+          {
+            "company": {
+              "name": "str"
+            },
+            "isAuthorized": "bool",
+            "offers": [
+              {
+                "inventoryLevel": "int",
+                "moq": "int",
+                "prices": [
+                  {
+                    "quantity": "int",
+                    "price": "float"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "memory_type": "str",
+        "memory_size": "str",
+        "speed": "str",
+        "voltage": "str",
+        "package_type": "str",
+        "temperature_range": "str",
+        "interface": "str",
+        "lifecycle_status": "str",
+        "specs": {
+          "Projected EOL Date": "str",
+          "Access Time": "str",
+          "Ambient Temperature Range High": "str",
+          "Country of Origin": "str",
+          "Frequency": "str",
+          "Height": "str",
+          "Interface": "str",
+          "Introduction Date": "str",
+          "Length": "str",
+          "Lifecycle Status": "str",
+          "Max Operating Temperature": "str",
+          "Max Supply Voltage": "str",
+          "Memory Size": "str",
+          "Memory Type": "str",
+          "Min Operating Temperature": "str",
+          "Min Supply Voltage": "str",
+          "Mount": "str",
+          "Number of Pins": "str",
+          "RoHS": "str",
+          "Width": "str"
+        },
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "moq": "int",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ],
+            "minPrice": "float"
+          }
+        ],
+        "in_stock_count": "int",
+        "authorized_sellers": [
+          "str"
+        ],
+        "unauthorized_sellers": [
+          "str"
+        ],
+        "description": "str"
+      },
+      "part_data": {
+        "mpn": "str",
+        "shortDescription": "str",
+        "manufacturer": {
+          "name": "str"
+        },
+        "specs": [
+          {
+            "attribute": {
+              "name": "str"
+            },
+            "displayValue": "str"
+          }
+        ],
+        "sellers": [
+          {
+            "company": {
+              "name": "str"
+            },
+            "isAuthorized": "bool",
+            "offers": [
+              {
+                "inventoryLevel": "int",
+                "moq": "int",
+                "prices": [
+                  {
+                    "quantity": "int",
+                    "price": "float"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

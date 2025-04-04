@@ -1,0 +1,82 @@
+{
+  "results": [
+    {
+      "query": "Where is Microchip located?",
+      "context": "--- ITEM 1 ---\nManufacturer: Microchip\nLocation: Chandler, Arizona, U.S.\nComponents: AT32UC3B1256-AUT, PIC12C509A-04I/P, PIC10F200T-I/OT, PIC10LF322-I/MC, PIC16F627-20/P, ... and more\nWeather: clear sky, Temperature: 26.3\n\n--- ITEM 2 ---\nManufacturer: Microchip\nLocation: Chandler, Arizona, U.S.\nComponents: AT32UC3B1256-AUT, PIC12C509A-04I/P, PIC10F200T-I/OT, PIC10LF322-I/MC, PIC16F627-20/P, ... and more\nWeather: clear sky, Temperature: 26.3\n\n",
+      "response": "Microchip is located in Chandler, Arizona, U.S.",
+      "expected_answer": "Microchip Technology Inc. is headquartered in Chandler, Arizona, U.S., Microchip USA is headquartered in Florida, U.S.",
+      "metrics": {
+        "context_relevance": 1.0,
+        "answer_relevance": 1.0,
+        "faithfulness": 1.0,
+        "answer_correctness": 0.5
+      }
+    },
+    {
+      "query": "What is the pricing for AT32UC3B1256-AUT microcontrollers?",
+      "context": "--- ITEM 1 ---\nComponent: AT32UC3B1256-AUT\nType: Microcontroller\nSpecifications: {'Projected EOL Date': '2039-11-13', 'Case/Package': 'TQFP', 'Core Architecture': 'AVR', 'Country of... (truncated)\nManufacturer: Microchip\nSeller: Arrow Electronics\n\n--- ITEM 2 ---\nComponent: AT32UC3B1256-AUT\nType: Microcontroller\nSpecifications: {'Projected EOL Date': '2039-11-13', 'Case/Package': 'TQFP', 'Core Architecture': 'AVR', 'Country of... (truncated)\nManufacturer: Microchip\nSeller: Onlinecomponents.com\n\n--- ITEM 3 ---\nComponent: AT32UC3B1256-AUT\nType: Microcontroller\nSpecifications: {'Projected EOL Date': '2039-11-13', 'Case/Package': 'TQFP', 'Core Architecture': 'AVR', 'Country of... (truncated)\nManufacturer: Microchip\nSeller: Rochester Electronics\n\n",
+      "response": "I'm sorry, but the information provided in the knowledge graph does not include the pricing for the AT32UC3B1256-AUT microcontrollers. You may want to check with the sellers mentioned - Arrow Electronics, Onlinecomponents.com, and Rochester Electronics - for pricing information.",
+      "expected_answer": "The AT32UC3B1256-AUT microcontroller is available starting at $4.08 per unit from authorised distributors for single-unit purchases. For bulk orders of 250+ units, prices typically range from $5.53 to $7.24 per unit, depending on the seller.",
+      "metrics": {
+        "context_relevance": 0.0,
+        "answer_relevance": 1.0,
+        "faithfulness": 1.0,
+        "answer_correctness": 0.0
+      }
+    },
+    {
+      "query": "How much inventory of memory chips is available?",
+      "context": "--- ITEM 1 ---\nComponent: SDS2/512GB\nType: MemoryChip\nSpecifications: {'Color': 'Black'}\nManufacturer: Kingston\nSeller: Avnet\n\n--- ITEM 2 ---\nComponent: SDS2/512GB\nType: MemoryChip\nSpecifications: {'Color': 'Black'}\nManufacturer: Kingston\nSeller: Zoro\n\n--- ITEM 3 ---\nComponent: SDS2/512GB\nType: MemoryChip\nSpecifications: {'Color': 'Black'}\nManufacturer: Kingston\nSeller: ACDS\n\n",
+      "response": "The knowledge graph information provided does not specify the quantity of memory chips available in inventory. Therefore, it is not possible to answer the user's question about how much inventory of memory chips is available.",
+      "expected_answer": "Memory Chip 47L16-I/ST by Microchip: Arrow Electronics has 104 units, Newark has 356 units and Onlinecomponents.com has 1000 units. Memory Chip 23K640-I/SN by Microchip: Mouser has 181 units and Microchip has 500 units. Memory Chip 25200BV-1/SN by Microchip: Arrow Electronics has 256 units, Rochester Electronics has 500 units, and Verical has 3653 units. Memory Chip 93C74AN-I/SN by Microchip: Arrow Electronics has 522 units, Newark has 84 units, and Onlinecomponents.com has 800 units. Memory Chip 25LV010A-I/P by Microchip: Arrow Electronics has 201 units and Mouser has 402 units.",
+      "metrics": {
+        "context_relevance": 0.2,
+        "answer_relevance": 1.0,
+        "faithfulness": 1.0,
+        "answer_correctness": 0.0
+      }
+    },
+    {
+      "query": "What is the weather like for manufacturers in Arizona?",
+      "context": "--- ITEM 1 ---\nLocation: Chandler, Arizona, U.S.\nWeather: clear sky, Temperature: 26.3\nForecast: clear sky, Temp Range: 15.48 - 24.04\nManufacturers: Microchip\nSellers: Microchip\n\n--- ITEM 2 ---\nLocation: Chandler, Arizona, U.S.\nWeather: clear sky, Temperature: 26.3\nForecast: clear sky, Temp Range: 20.19 - 23.43\nManufacturers: Microchip\nSellers: Microchip\n\n--- ITEM 3 ---\nLocation: Chandler, Arizona, U.S.\nWeather: clear sky, Temperature: 26.3\nForecast: few clouds, Temp Range: 21.35 - 24.1\nManufacturers: Microchip\nSellers: Microchip\n\n",
+      "response": "The weather for manufacturers in Chandler, Arizona is currently clear sky with a temperature of 26.3\u00b0C. The forecast shows clear sky with temperature ranges from 15.48\u00b0C to 24.04\u00b0C, 20.19\u00b0C to 23.43\u00b0C, and few clouds with a temperature range from 21.35\u00b0C to 24.1\u00b0C. The manufacturer in this location is Microchip.",
+      "expected_answer": "The weather for manufacturers in Chandler, Arizona, U.S., specifically for Microchip, is currently clear with a temperature of 26.3\u00b0C. The forecast varies slightly, with clear skies and temperature range from 21.5\u00b0C to 24.1\u00b0C.",
+      "metrics": {
+        "context_relevance": 1.0,
+        "answer_relevance": 0.7,
+        "faithfulness": 1.0,
+        "answer_correctness": 0.7
+      }
+    },
+    {
+      "query": "Which sellers distribute Microchip memory components?",
+      "context": "--- ITEM 1 ---\nSeller: Microchip USA\nLocation: Florida, U.S.\nProducts:\n  - S26HS01GTGABHI030, Type: MemoryChip\n    Inventory: 1844, Price range: 53.31 - 52.84\n  - N25S830HAT22I, Type: MemoryChip\n    Inventory: 3023, Price range: 14 - 13.96\n  - BFC280823109, Type: Capacitor\n    Inventory: 1899, Price range: 20.5416 - 20.4782\n\n--- ITEM 2 ---\nComponent: S26HS01GTGABHI030\nType: MemoryChip\nSpecifications: {'Lifecycle Status': 'Production (Last Updated: 4 years ago)'}\nManufacturer: Infineon\nSeller: Arrow Electronics\n\n--- ITEM 3 ---\nComponent: S26HS01GTGABHI030\nType: MemoryChip\nSpecifications: {'Lifecycle Status': 'Production (Last Updated: 4 years ago)'}\nManufacturer: Infineon\nSeller: Rochester Electronics\n\n",
+      "response": "The sellers that distribute Microchip memory components are Microchip USA, Arrow Electronics, and Rochester Electronics. Microchip USA is located in Florida, U.S. and distributes memory components such as S26HS01GTGABHI030 and N25S830HAT22I. Arrow Electronics and Rochester Electronics also distribute the memory component S26HS01GTGABHI030.",
+      "expected_answer": "Arrow Electronics, Newark, Onlinecomponents.com, Mouser, Rochester Electronics, Master Electronics, DigiKey, Future Electronics and Verical distribute various Microchip memory components.",
+      "metrics": {
+        "context_relevance": 0.9,
+        "answer_relevance": 1.0,
+        "faithfulness": 1.0,
+        "answer_correctness": 0.3
+      }
+    },
+    {
+      "query": "Which electronic components have facilities in locations with active weather alerts that might disrupt supply in the next month?",
+      "context": "--- ITEM 1 ---\nSeller: Future Electronics\nLocation: Bolton, U.K.\nProducts:\n  - PIC12C509A-04I/P, Type: Microcontroller\n    Inventory: 127, Price range: 1.39 - 1.34\n  - PIC10F200T-I/OT, Type: Microcontroller\n    Inventory: 21041, Price range: 1.12 - 0.88\n  - PIC10LF322-I/MC, Type: Microcontroller\n    Inventory: 0, Price range: 0.725 - 0.725\n  ... and 14 more products\n\n--- ITEM 2 ---\nLocation: Illinois, U.S. \nWeather: overcast clouds, Temperature: 16.41\nForecast: moderate rain, Temp Range: 14.04 - 18.47\nSellers: Eastek\n\n--- ITEM 3 ---\nLocation: Illinois, U.S. \nWeather: overcast clouds, Temperature: 16.41\nForecast: moderate rain, Temp Range: 8.64 - 19.17\nSellers: Eastek\n\n",
+      "response": "Based on the information provided in the knowledge graph, it's not possible to answer the user's question accurately. While we have information about the locations of some facilities and their current weather conditions, there's no specific information about active weather alerts that might disrupt supply in the next month. Furthermore, the electronic components associated with the facilities in these locations are not specified.",
+      "expected_answer": "Infineon (Munich, Germany) \u2014 Moderate snowfall alert issued until April 5, Microchip (Bangkok, Thailand) \u2014 Heavy rainfall warning active through April 7, NXP Semiconductors (Kaohsiung, Taiwan) \u2014 Typhoon-related marine weather warning in effect.",
+      "metrics": {
+        "context_relevance": 0.5,
+        "answer_relevance": 0.7,
+        "faithfulness": 0.9,
+        "answer_correctness": 0.0
+      }
+    }
+  ],
+  "average_scores": {
+    "context_relevance": 0.6,
+    "answer_relevance": 0.9,
+    "faithfulness": 0.9833333333333334,
+    "answer_correctness": 0.25
+  }
+}

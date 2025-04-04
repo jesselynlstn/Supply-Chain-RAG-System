@@ -1,0 +1,145 @@
+{
+  "collection_name": "capacitors_cleaned",
+  "total_documents": 10,
+  "sample_documents": 5,
+  "schema": [
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "specs": {
+          "Dielectric": "str"
+        },
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "minPrice": "float",
+            "moq": "int",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ]
+          }
+        ],
+        "description": "str"
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "specs": {
+          "Depth": "str",
+          "Features": "str",
+          "Length": "str",
+          "Max Operating Temperature": "str",
+          "Min Operating Temperature": "str",
+          "Mount": "str",
+          "Radiation Hardening": "str",
+          "RoHS": "str",
+          "Termination": "str",
+          "Voltage Rating": "str"
+        },
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "minPrice": "float",
+            "moq": "int",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ]
+          }
+        ],
+        "description": "str"
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "specs": {},
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "minPrice": "float",
+            "moq": "int",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ]
+          }
+        ],
+        "description": "str"
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "specs": {},
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "minPrice": "float",
+            "moq": "int",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ]
+          }
+        ],
+        "description": "str"
+      }
+    },
+    {
+      "text": "str",
+      "metadata": {
+        "mpn": "str",
+        "manufacturer": "str",
+        "component_type": "str",
+        "specs": {},
+        "sellers": [
+          {
+            "name": "str",
+            "isAuthorized": "bool",
+            "inventory": "int",
+            "minPrice": "float",
+            "moq": "int",
+            "pricing": [
+              {
+                "quantity": "int",
+                "price": "float"
+              }
+            ]
+          }
+        ],
+        "description": "str"
+      }
+    }
+  ]
+}
