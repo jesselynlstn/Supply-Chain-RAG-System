@@ -22,24 +22,6 @@ The system follows a modular architecture with four key layers:
 3. **Retrieval Layer**: Implement vector similarity and graph-based retrieval
 4. **LLM Query Interface**: Handle user queries using OpenAI's models
 
-## Components
-
-## 🚀 Project Structure
-
-# 📦 Supply Chain Resilience – Data Engineering Project
-
-This project develops a resilient, scalable data engineering pipeline that uses **LLM-powered Retrieval-Augmented Generation (RAG)** and **Monte Carlo Protocol (MCP)** to assess semiconductor supply chain risks. It demonstrates best practices in ingestion, processing, embedding, evaluation, and deployment using modular scripts, Docker, Git, and automation tools.
-
----
-
-## 🧱 Architecture Overview
-
-The system follows a modular 4-layer architecture:
-
-1. **Data Ingestion Layer** – Collects multi-source data via APIs, web scraping, and files
-2. **Data Processing Layer** – Cleans, structures, and stores data (JSON/CSV)
-3. **Retrieval Layer** – Builds a vector index and knowledge graph (RAG)
-4. **LLM/MCP Interface Layer** – Supports querying via OpenAI and scenario simulations
 
 ---
 
@@ -86,7 +68,6 @@ SUPPLY_CHAIN_RESILIENCE/
 - `ingest_weather_alerts.py` :  Retrieves active weather alerts that could impact transportation or logistics hubs
 - `ingest_weather forecasts.py`:  Pulls 7 days weather forecasts for key company sites. 
 - `export_mongoweather_to_csv.py`: downloaded to data/raw to keep as backup
-
 
 
 ### 02_data_cleaning - ETL Pipeline
